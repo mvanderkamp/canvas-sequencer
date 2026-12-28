@@ -1,6 +1,7 @@
 # canvas-sequencer
 
 [![Node.js CI](https://github.com/mvanderkamp/canvas-sequencer/actions/workflows/node.js.yml/badge.svg)](https://github.com/mvanderkamp/canvas-sequencer/actions/workflows/node.js.yml)
+[![Coverage Status](https://coveralls.io/repos/github/mvanderkamp/canvas-sequencer/badge.svg?branch=main)](https://coveralls.io/github/mvanderkamp/canvas-sequencer?branch=main)
 [![npm version](https://img.shields.io/npm/v/canvas-sequencer)](https://www.npmjs.com/package/canvas-sequencer)
 
 Store, serialize, parse, and execute series of canvas context instructions!
