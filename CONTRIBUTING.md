@@ -25,7 +25,6 @@ npm test
 Additional useful commands:
 
 ```bash
-npm run test:coverage
 npm run build:debug
 npm run lint:fix
 ```
