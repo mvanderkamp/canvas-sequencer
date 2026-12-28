@@ -17,6 +17,8 @@ tags
 # test coverage
 coverage
 
+# coveralls tokens
+.coveralls.yml
 .parcel-cache/
 
 # Build artefacts
