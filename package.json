@@ -52,7 +52,18 @@
     "lint:fix": "eslint index.js src tests --fix",
     "test": "jest",
     "test:types": "tsc --noEmit --strict --module Node16 --moduleResolution Node16 --target ES2022 --lib ES2022,DOM tests/types/consumer.ts",
+    "test:coverage": "jest --coverage",
     "test:debug": "node inspect $(npm bin)/jest --runInBand"
+  },
+  "jest": {
+    "testEnvironmentOptions": {
+      "url": "http://localhost/"
+    },
+    "coveragePathIgnorePatterns": [
+      "/node_modules/",
+      "/dist/",
+      "/tests/"
+    ]
   },
   "devDependencies": {
     "@stylistic/eslint-plugin": "^5.10.0",
